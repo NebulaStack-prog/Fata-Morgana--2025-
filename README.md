@@ -20,3 +20,5 @@ As a result, the image of the object may appear elevated above the horizon, stre
 **Fata Morgana** is particularly common in situations with strong temperature gradients near the surface — for example, over the sea or heated ground.
 
 ![](IMG_20260813_031224_193.jpg)
+
+© NESTIMS
