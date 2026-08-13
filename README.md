@@ -1,5 +1,7 @@
 # Fata Morgana 
 
+<img src="https://github.com/NebulaStack-prog/Fata-Morgana-2025/raw/main/FM.png" width="200" height="230">
+
 * **ID:** NS-P001
 * **Date:** 30.12.25
 
