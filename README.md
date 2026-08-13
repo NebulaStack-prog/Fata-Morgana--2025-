@@ -11,7 +11,7 @@
 
 As light from a distant object, such as a ship or coastline, passes through these layers, it does not travel in a straight line. Instead, it is gradually refracted by the atmosphere, sometimes following a curved path.
 
-![](IMG_20260813_031218_090.jph)
+![](IMG_20260813_031218_090.jpg)
 
 As a result, the image of the object may appear elevated above the horizon, stretched, inverted, or divided into several parts. As temperature and air movement change, the structure of the mirage can change rapidly.
 
